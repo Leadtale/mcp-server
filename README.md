@@ -25,7 +25,7 @@ Every tool result includes credit-usage info so you always know what an action c
 
 1. A LeadTale account — [sign up](https://leadtale.com/signup) if you don't have one.
 2. An API key from **Settings → Developer → API Keys** in your LeadTale dashboard.
-3. Node.js 20 or higher (Claude Desktop ships with its own Node — you don't need to install separately).
+3. Node.js 22 or higher (Claude Desktop ships with its own Node — you don't need to install separately).
 
 ### Claude Desktop
 
