@@ -22,7 +22,7 @@ export class LeadTaleClient {
     }
     this.apiKey = opts.apiKey;
     this.baseUrl = (opts.baseUrl ?? DEFAULT_BASE).replace(/\/$/, '');
-    this.version = opts.version ?? '0.1.0';
+    this.version = opts.version ?? '0.1.1';
   }
 
   async call<T>(opts: RequestOptions): Promise<LeadTaleResponse<T>> {

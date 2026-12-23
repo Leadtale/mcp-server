@@ -1,6 +1,6 @@
 {
   "name": "@leadtale/mcp-server",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official MCP server for LeadTale. Connect your AI tools to LeadTale contact + company intelligence via stdio (Claude Desktop, Cursor, Zed, Continue).",
   "keywords": [
     "mcp",
